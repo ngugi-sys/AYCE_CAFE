@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>African Cuisine | AYCE Café</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { background: #0f0f0f; color: #ccc; font-family: 'Segoe UI', sans-serif; }
+h2.section-title { color: #c9a24d; text-align: center; margin-bottom: 40px; }
+
+.african-card { 
+  background: rgba(30, 25, 20, 0.85); 
+  border: 1px solid #c9a24d; 
+  border-radius: 18px; 
+  overflow: hidden; 
+  transition: 0.3s; 
+}
+.african-card:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0 12px 30px rgba(201,162,77,0.25); 
+}
+.african-card img { border-radius: 50%; width: 120px; height: 120px; margin: 20px auto 0; display:block; object-fit: cover; border: 3px solid #c9a24d; }
+.african-card .card-body { text-align:center; padding: 15px; }
+.african-card .card-body h6 { color:#fff; margin-bottom:5px; }
+.african-card .card-body p { color:#aaa; font-size:13px; margin-bottom:8px; }
+.african-card .card-body .tag { font-size:12px; color:#c9a24d; border:1px solid #c9a24d; padding:3px 10px; border-radius:15px; }
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a.active {
+  color: #c9a24d;
+  border-bottom: 2px solid #c9a24d;
+  padding-bottom: 5px;
+}
+.ayce-footer {
+  background: #0b0b0b;
+  border-top: 1px solid rgba(201,162,77,0.3);
+  color: #aaa;
+}
+
+.footer-brand {
+  color: #c9a24d;
+  letter-spacing: 2px;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c9a24d;
+}
+
+.footer-line {
+  border-color: rgba(201,162,77,0.2);
+  margin: 30px 0;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+
+</style>
+</head>
+<body>
+<section class="container my-5">
+<h2 class="section-title">African Cuisine</h2>
+<div class="row g-4">
+<section style="margin-top: 60px;">
+ <div class="nav-links text-center">
+  <a href="ayce.html" class="active">HOME</a>
+  <a href="menu.html" class="active">MENU</a>
+  <a href="maindishes.html" class="active">MAIN DISHES</a>
+  <a href="desserts.html" class="active">DESSERTS</a>
+  <a href="starters.html" class="active">STARTERS</a>
+  </div>
+</section>
+<!-- Example Card -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/jollof rice.jpg" alt="Jollof Rice">
+    <div class="card-body">
+      <h6>Jollof Rice</h6>
+      <p>Spicy tomato-based rice with vegetables and choice of protein.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Repeat 7 more dishes -->
+<!-- Bobotie -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/bobotie.jpg" alt="Bobotie">
+    <div class="card-body">
+      <h6>Bobotie</h6>
+      <p>Spiced minced meat baked with a creamy egg topping, South African classic.</p>
+      <span class="tag">Included</span>
+    </div>
+  </div>
+</div>
+
+<!-- Injera & Stew -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/injera.jpg" alt="Injera & Stew">
+    <div class="card-body">
+      <h6>Injera & Stew</h6>
+      <p>Traditional Ethiopian flatbread served with rich vegetable stew.</p>
+      <span class="tag">Vegan</span>
+    </div>
+  </div>
+</div>
+
+<!-- Bunny Chow -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/bunny.jpg" alt="Bunny Chow">
+    <div class="card-body">
+      <h6>Bunny Chow</h6>
+      <p>Hollowed bread filled with spicy curry, a South African favorite.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Chakalaka -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/chakalaka.jpg" alt="Chakalaka">
+    <div class="card-body">
+      <h6>Chakalaka</h6>
+      <p>Spicy vegetable relish, perfect with bread or pap.</p>
+      <span class="tag">Vegan</span>
+    </div>
+  </div>
+</div>
+
+<!-- Suya -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/suya.jpg" alt="Suya">
+    <div class="card-body">
+      <h6>Suya</h6>
+      <p>West African grilled skewered meat, spiced and smoky.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Egusi Soup -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/egusi soup.jpg" alt="Egusi Soup">
+    <div class="card-body">
+      <h6>Egusi Soup</h6>
+      <p>Nigerian melon seed soup with tender meat or fish and leafy greens.</p>
+      <span class="tag">Included</span>
+    </div>
+  </div>
+</div>
+
+<!-- Biltong -->
+<div class="col-md-3 col-sm-6">
+  <div class="african-card">
+    <img src="images/biltong.jpg" alt="Biltong">
+    <div class="card-body">
+      <h6>Biltong</h6>
+      <p>Air-dried cured meat, perfect for snacking or appetizers.</p>
+      <span class="tag">Included</span>
+    </div>
+  </div>
+</div>
+
+</div>
+</section>
+<footer class="ayce-footer mt-5">
+  <div class="container py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-brand">AYCE CAFÉ</h5>
+        <p class="footer-text">
+          All You Can Eat café offering global flavors, crafted with passion
+          and served in a warm, modern atmosphere.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="ayce.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="desserts.html">Desserts</a></li>
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Visit Us</h6>
+        <p class="footer-text">
+          Open Daily: 10:00 AM – 11:00 PM<br>
+          City Center<br>
+          +254 700 000 000
+        </p>
+      </div>
+
+    </div>
+</footer>
+<!-- Footer -->
+<footer class="p-1 bg-dark">
+  <h5 class="text-light text-center bg-dark">Developed by Ngugi Faith.&copy;2024. All rights Reserved</h5>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desserts | AYCE Café</title>
+<link rel="stylesheet" href="css/bootstrap.css">
+<script src="starters.htmlbootstrap.js"></script>
+<style>
+body {
+  background: #0f0f0f;
+  color: #ccc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Titles */
+.section-title {
+  color: #c9a24d;
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.section-subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 40px;
+}
+
+/* Dessert Card */
+.dessert-card {
+  background: linear-gradient(180deg, rgba(30,30,30,0.9), rgba(15,15,15,0.9));
+  border: 1px solid rgba(201,162,77,0.25);
+  border-radius: 22px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.dessert-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(201,162,77,0.28);
+}
+
+.dessert-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.dessert-body {
+  padding: 22px;
+  text-align: center;
+}
+
+.dessert-body h6 {
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.dessert-body p {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.dessert-tag {
+  font-size: 12px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  border: 1px solid #c9a24d;
+  color: #c9a24d;
+}
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a.active {
+  color: #c9a24d;
+  border-bottom: 2px solid #c9a24d;
+  padding-bottom: 5px;
+}
+.ayce-footer {
+  background: #0b0b0b;
+  border-top: 1px solid rgba(201,162,77,0.3);
+  color: #aaa;
+}
+
+.footer-brand {
+  color: #c9a24d;
+  letter-spacing: 2px;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c9a24d;
+}
+
+.footer-line {
+  border-color: rgba(201,162,77,0.2);
+  margin: 30px 0;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="container my-5">
+  <h2 class="section-title">Desserts</h2>
+  <p class="section-subtitle">Indulge in something sweet</p>
+  <div class="row g-4">
+ <section style="margin-top: 60px;">
+    <div class="nav-links text-center">
+    <a href="ayce.html" class="active">HOME</a>
+    <a href="menu.html" class="active">MENU</a>
+    <a href="maindishes.html" class="active">MAIN DISHES</a>
+    <a href="desserts.html" class="active">DESSERTS</a>
+    <a href="starters.html" class="active">STARTERS</a>
+    </div>
+  </section>
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/chocolate lava.jpg" alt="Chocolate Lava Cake">
+        <div class="dessert-body">
+          <h6>Chocolate Lava Cake</h6>
+          <p>Warm chocolate cake with a rich molten center.</p>
+          <span class="dessert-tag">Chef's Favorite</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/cheese cake.jpg" alt="Cheesecake">
+        <div class="dessert-body">
+          <h6>Classic Cheesecake</h6>
+          <p>Creamy baked cheesecake with a buttery biscuit base.</p>
+          <span class="dessert-tag">Popular</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/tiramisu2.jpg" alt="Tiramisu">
+        <div class="dessert-body">
+          <h6>Tiramisu</h6>
+          <p>Italian classic layered with espresso-soaked sponge.</p>
+          <span class="dessert-tag">Classic</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/brownies.jpg" alt="Brownies">
+        <div class="dessert-body">
+          <h6>Chocolate Brownies</h6>
+          <p>Fudgy brownies with a crisp top and soft center.</p>
+          <span class="dessert-tag">Rich</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/ice cream trio.jpg" alt="Ice Cream Trio">
+        <div class="dessert-body">
+          <h6>Ice Cream Trio</h6>
+          <p>Three scoops of assorted classic flavors.</p>
+          <span class="dessert-tag">Cold</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/fruit tart.jpg" alt="Fruit Tart">
+        <div class="dessert-body">
+          <h6>Fruit Tart</h6>
+          <p>Buttery crust filled with cream and fresh fruits.</p>
+          <span class="dessert-tag">Fresh</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/pancakes.jpg" alt="Pancakes">
+        <div class="dessert-body">
+          <h6>Pancakes</h6>
+          <p>Fluffy pancakes served with syrup and butter.</p>
+          <span class="dessert-tag">Soft</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/waffles.jpg" alt="Waffles">
+        <div class="dessert-body">
+          <h6>Belgian Waffles</h6>
+          <p>Golden waffles topped with sugar and cream.</p>
+          <span class="dessert-tag">Crispy</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/coconut churros.jpg" alt="Coconut Churros">
+        <div class="dessert-body">
+          <h6>Coconut Churros</h6>
+          <p>Fried dough sticks dusted with cinnamon sugar.</p>
+          <span class="dessert-tag">Warm</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/apple pie.jpg" alt="Apple Pie">
+        <div class="dessert-body">
+          <h6>Apple Pie</h6>
+          <p>Spiced apple filling baked in a flaky crust.</p>
+          <span class="dessert-tag">Classic</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/creme brulee.jpg" alt="Crème Brûlée">
+        <div class="dessert-body">
+          <h6>Crème Brûlée</h6>
+          <p>Vanilla custard with a caramelized sugar crust.</p>
+          <span class="dessert-tag">Elegant</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-sm-6">
+      <div class="dessert-card">
+        <img src="images/banana split.jpg" alt="Banana Split">
+        <div class="dessert-body">
+          <h6>Banana Split</h6>
+          <p>Classic banana dessert with ice cream and sauce.</p>
+          <span class="dessert-tag">Fun</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer class="ayce-footer mt-5">
+  <div class="container py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-brand">AYCE CAFÉ</h5>
+        <p class="footer-text">
+          All You Can Eat café offering global flavors, crafted with passion
+          and served in a warm, modern atmosphere.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="ayce.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="desserts.html">Desserts</a></li>
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Visit Us</h6>
+        <p class="footer-text">
+          Open Daily: 10:00 AM – 11:00 PM<br>
+          City Center<br>
+          +254 700 000 000
+        </p>
+      </div>
+
+    </div>
+</footer>
+<!-- Footer -->
+<footer class="p-1 bg-dark">
+  <h5 class="text-light text-center bg-dark">Developed by Ngugi Faith.&copy;2024. All rights Reserved</h5>
+</footer>
+
+
+</body>
+</html>

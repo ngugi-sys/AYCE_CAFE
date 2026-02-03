@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asian Cuisine | AYCE Café</title>
+<link rel="stylesheet" href="css/bootstrap.css">
+<script src="js/bootstrap.js"></script>
+<style>
+body {
+  background: #0f0f0f;
+  color: #ccc;
+  font-family: 'Segoe UI', sans-serif;
+}
+h2.section-title {
+  color: #e63946; /* subtle red accent */
+  text-align: center;
+  margin-bottom: 40px;
+}
+.asian-card {
+  background: rgba(25,25,25,0.85);
+  border: 1px solid #e63946;
+  border-radius: 12px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+.asian-card:hover {
+  transform: translateY(-5px);
+  border-color: #f1faee;
+  box-shadow: 0 10px 25px rgba(230,57,70,0.25);
+}
+.asian-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.asian-card .card-body {
+  text-align:center;
+  padding: 15px;
+}
+.asian-card .card-body h6 {
+  color:#fff;
+  margin-bottom:5px;
+}
+.asian-card .card-body p {
+  color:#aaa;
+  font-size:13px;
+  margin-bottom:8px;
+}
+.asian-card .card-body .tag {
+  font-size:12px;
+  color:#e63946;
+  border:1px solid #e63946;
+  padding:3px 10px;
+  border-radius:15px;
+}
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a.active {
+  color: #c9a24d;
+  border-bottom: 2px solid #c9a24d;
+  padding-bottom: 5px;
+}
+.ayce-footer {
+  background: #0b0b0b;
+  border-top: 1px solid rgba(201,162,77,0.3);
+  color: #aaa;
+}
+
+.footer-brand {
+  color: #c9a24d;
+  letter-spacing: 2px;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c9a24d;
+}
+
+.footer-line {
+  border-color: rgba(201,162,77,0.2);
+  margin: 30px 0;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+
+</style>
+</head>
+<body>
+
+<section class="container my-5">
+<h2 class="section-title">Asian Cuisine</h2>
+<div class="row g-4">
+
+  <section style="margin-top: 60px;">
+ <div class="nav-links text-center">
+  <a href="ayce.html" class="active">HOME</a>
+  <a href="menu.html" class="active">MENU</a>
+  <a href="maindishes.html" class="active">MAIN DISHES</a>
+  <a href="desserts.html" class="active">DESSERTS</a>
+  <a href="starters.html" class="active">STARTERS</a>
+  </div>
+</section>
+
+<!-- Dish 1: Sushi Platter -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/sushi platter.jpg" alt="Sushi Platter">
+    <div class="card-body">
+      <h6>Sushi Platter</h6>
+      <p>Assorted sushi rolls with fresh fish, avocado, and vegetables.</p>
+      <span class="tag">Vegan</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 2: Ramen -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/ramen.jpg" alt="Ramen">
+    <div class="card-body">
+      <h6>Ramen</h6>
+      <p>Rich broth with noodles, soft-boiled egg, and marinated pork slices.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 3: Pad Thai -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/pad thai.jpg" alt="Pad Thai">
+    <div class="card-body">
+      <h6>Pad Thai</h6>
+      <p>Stir-fried rice noodles with tofu, shrimp, peanuts, and tamarind sauce.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 4: Dim Sum -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/dumplings.jpg" alt="Dumplings">
+    <div class="card-body">
+      <h6>Dumplings</h6>
+      <p>Steamed dumplings filled with meat, seafood, and vegetables.</p>
+      <span class="tag">Special</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 5: Teriyaki Chicken -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/teriyaki chicken.jpg" alt="Teriyaki Chicken">
+    <div class="card-body">
+      <h6>Teriyaki Chicken</h6>
+      <p>Grilled chicken glazed with sweet and savory teriyaki sauce.</p>
+      <span class="tag">Special</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 6: Korean Bibimbap -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/bibimbap.jpg" alt="Bibimbap">
+    <div class="card-body">
+      <h6>Korean Bibimbap</h6>
+      <p>Mixed rice with vegetables, beef, and a fried egg, served with spicy sauce.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 7: Thai Green Curry -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/thai curry.jpg" alt="Thai Green Curry">
+    <div class="card-body">
+      <h6>Thai Green Curry</h6>
+      <p>Creamy coconut curry with chicken, vegetables, and fragrant herbs.</p>
+      <span class="tag">Spicy</span>
+    </div>
+  </div>
+</div>
+
+<!-- Dish 8: Tempura -->
+<div class="col-md-3 col-sm-6">
+  <div class="asian-card">
+    <img src="images/tempura.jpg" alt="Tempura">
+    <div class="card-body">
+      <h6>Tempura</h6>
+      <p>Crispy lightly battered shrimp and vegetables, served with dipping sauce.</p>
+      <span class="tag">Special</span>
+    </div>
+  </div>
+</div>
+<footer class="ayce-footer mt-5">
+  <div class="container py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-brand">AYCE CAFÉ</h5>
+        <p class="footer-text">
+          All You Can Eat café offering global flavors, crafted with passion
+          and served in a warm, modern atmosphere.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="ayce.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="desserts.html">Desserts</a></li>
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Visit Us</h6>
+        <p class="footer-text">
+          Open Daily: 10:00 AM – 11:00 PM<br>
+          City Center<br>
+          +254 700 000 000
+        </p>
+      </div>
+
+    </div>
+</footer>
+</body>
+
+<!-- Footer -->
+<footer class="p-1 bg-dark cover">
+  <h5 class="text-light text-center bg-dark">Developed by Ngugi Faith.&copy;2024. All rights Reserved</h5>
+</footer>
+</html>

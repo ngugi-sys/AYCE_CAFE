@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drinks | AYCE Café</title>
+<link rel="stylesheet" href="css/bootstrap.css">
+<script src="js/bootstrap.js"></script>
+<style>
+body {
+  background: #0f0f0f;
+  color: #ccc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Page Title */
+.section-title {
+  color: #c9a24d;
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.section-subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 40px;
+}
+
+/* Drink Card */
+.drink-card {
+  background: rgba(20,20,20,0.85);
+  border: 1px solid rgba(201,162,77,0.35);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.drink-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(201,162,77,0.25);
+}
+
+.drink-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.drink-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.drink-body h6 {
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.drink-body p {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+/* Tag */
+.drink-tag {
+  font-size: 12px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1px solid #c9a24d;
+  color: #c9a24d;
+}
+.ayce-footer {
+  background: #0b0b0b;
+  border-top: 1px solid rgba(201,162,77,0.3);
+  color: #aaa;
+}
+
+.footer-brand {
+  color: #c9a24d;
+  letter-spacing: 2px;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c9a24d;
+}
+
+.footer-line {
+  border-color: rgba(201,162,77,0.2);
+  margin: 30px 0;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="container my-5">
+  <h2 class="section-title">Drinks</h2>
+  <p class="section-subtitle">Refresh, relax, and sip something special</p>
+
+  <div class="row g-4">
+
+    <!-- 1 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/cappucino.jpg" alt="Cappuccino">
+        <div class="drink-body">
+          <h6>Cappuccino</h6>
+          <p>Rich espresso topped with creamy steamed milk and foam.</p>
+          <span class="drink-tag">HOT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/latte.jpg" alt="Latte">
+        <div class="drink-body">
+          <h6>Latte</h6>
+          <p>Smooth espresso blended with silky milk for a mellow taste.</p>
+          <span class="drink-tag">HOT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/espresso.jpg" alt="Espresso">
+        <div class="drink-body">
+          <h6>Espresso</h6>
+          <p>Bold, intense shot of freshly ground coffee beans.</p>
+          <span class="drink-tag">HOT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/hot chocolate.jpg" alt="Hot Chocolate">
+        <div class="drink-body">
+          <h6>Hot Chocolate</h6>
+          <p>Warm, rich cocoa topped with creamy milk foam.</p>
+          <span class="drink-tag">HOT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/iced coffee.jpg" alt="Iced Coffee">
+        <div class="drink-body">
+          <h6>Iced Coffee</h6>
+          <p>Chilled coffee served over ice for a refreshing boost.</p>
+          <span class="drink-tag">COLD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/lemonade.jpg" alt="Fresh Lemonade">
+        <div class="drink-body">
+          <h6>Fresh Lemonade</h6>
+          <p>Zesty lemons blended with sugar and chilled water.</p>
+          <span class="drink-tag">COLD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/iced tea.jpg" alt="Iced Tea">
+        <div class="drink-body">
+          <h6>Iced Tea</h6>
+          <p>Lightly brewed tea served cold with a citrus twist.</p>
+          <span class="drink-tag">COLD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/smoothie.jpg" alt="Smoothie">
+        <div class="drink-body">
+          <h6>Fruit Smoothie</h6>
+          <p>Fresh fruits blended into a creamy, refreshing drink.</p>
+          <span class="drink-tag">COLD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/milkshake.jpg" alt="Milkshake">
+        <div class="drink-body">
+          <h6>Milkshake</h6>
+          <p>Classic creamy shake available in chocolate or vanilla.</p>
+          <span class="drink-tag">SPECIAL</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/mocktail.jpg" alt="Mocktail Mojito">
+        <div class="drink-body">
+          <h6>Mojito Mocktail</h6>
+          <p>Mint, lime, and soda combined for a refreshing sip.</p>
+          <span class="drink-tag">SPECIAL</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/orange juice.jpg" alt="Orange Juice">
+        <div class="drink-body">
+          <h6>Fresh Orange Juice</h6>
+          <p>Freshly squeezed oranges served chilled.</p>
+          <span class="drink-tag">SPECIAL</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="drink-card">
+        <img src="images/coconut water.jpg" alt="Mineral Water">
+        <div class="drink-body">
+          <h6>Coconut Water</h6>
+          <p>Pure, refreshing still with fresh gringed and blended coconut</p>
+          <span class="drink-tag">SPECIAL</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer class="ayce-footer mt-5">
+  <div class="container py-5">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-brand">AYCE CAFÉ</h5>
+        <p class="footer-text">
+          All You Can Eat café offering global flavors, crafted with passion
+          and served in a warm, modern atmosphere.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="ayce.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="desserts.html">Desserts</a></li>
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="footer-title">Visit Us</h6>
+        <p class="footer-text">
+          Open Daily: 10:00 AM – 11:00 PM<br>
+           City Center<br>
+           +254 700 000 000
+        </p>
+      </div>
+
+    </div>
+</footer>
+<!-- Footer -->
+<footer class="p-1 bg-dark">
+  <h5 class="text-light text-center bg-dark">Developed by Ngugi Faith.&copy;2024. All rights Reserved</h5>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Main Dishes | AYCE Cafe</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #ccc;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    h2.section-title {
+      color: #c9a24d;
+      letter-spacing: 2px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .dish-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #333;
+      padding-bottom: 30px;
+    }
+
+    .dish-item img {
+      max-width: 300px;
+      width: 100%;
+      border-radius: 14px;
+      margin-right: 30px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .dish-description {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .dish-description h5 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .dish-description p {
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    /* Alternate layout: image on right */
+    .dish-item.reverse {
+      flex-direction: row-reverse;
+    }
+
+    @media (max-width: 768px) {
+      .dish-item, .dish-item.reverse {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .dish-item img, .dish-item.reverse img {
+        margin: 0 0 20px 0;
+      }
+    }
+     .nav-links {
+  padding: 20px 0;
+  background: transparent;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ccc;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a.active {
+  color: #c9a24d;
+  border-bottom: 2px solid #c9a24d;
+  padding-bottom: 5px;
+}
+
+.footer-link {
+  color: #c9a24d;
+  text-decoration: none;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #fff;
+}
+
+  </style>
+</head>
+
+<body>
+  <section class="container my-5">
+    <h2 class="section-title">Main Dishes</h2>
+
+    <section class="nav-links text-center">
+    <a href="ayce.html">HOME</a>
+    <a href="desserts.html">DESSERTS</a>
+    <a href="maindishes.html">MAIN DISHES</a>
+    <a href="menu.html">MENU</a>
+    </section>
+    <!-- Dish 1 -->
+    <div class="dish-item">
+      <img src="images/grilled salmon.jpg" alt="Grilled Salmon">
+      <div class="dish-description">
+        <h5>Grilled Salmon</h5>
+        <p>Freshly grilled salmon with a hint of lemon and garlic, served with seasonal vegetables and a light buttery sauce that enhances the natural flavors of the fish..</p>
+      </div>
+    </div>
+    <!-- Dish 2 -->
+    <div class="dish-item reverse">
+      <img src="images/ribeye steak.jpg" alt="Ribeye Steak">
+      <div class="dish-description">
+        <h5>Ribeye Steak</h5>
+        <p>Freshly grilled salmon with a hint of lemon and garlic, served with seasonal vegetables and a light buttery sauce that enhances the natural flavors of the fish.</p>
+      </div>
+    </div>
+    <!-- Dish 3 -->
+    <div class="dish-item">
+      <img src="images/chicken alfredo.jpg" alt="Chicken Alfredo">
+      <div class="dish-description">
+        <h5>Chicken Alfredo</h5>
+        <p>Grilled chicken atop creamy Alfredo pasta, finished with parmesan and a sprinkle of fresh herbs, creating a rich yet balanced flavor profile.</p>
+      </div>
+    </div>
+    <!-- Dish 4 -->
+    <div class="dish-item reverse">
+      <img src="images/vegetable lasagna.jpg" alt="Vegetarian Lasagna">
+      <div class="dish-description">
+        <h5>Vegetarian Lasagna</h5>
+        <p>Grilled chicken atop creamy Alfredo pasta, finished with parmesan and a sprinkle of fresh herbs, creating a rich yet balanced flavor profile.</p>
+      </div>
+    </div>
+    <!-- Dish 5 -->
+    <div class="dish-item">
+      <img src="images/lamb chops.jpg" alt="Lamb Chops">
+      <div class="dish-description">
+        <h5>Lamb Chops</h5>
+        <p>Succulent lamb chops seasoned with rosemary and garlic, grilled to perfection and served with creamy mashed potatoes and lightly sautéed vegetables.</p>
+      </div>
+    </div>
+    <!-- Dish 6 -->
+    <div class="dish-item reverse">
+      <img src="images/seafood paella.jpg" alt="Seafood Paella">
+      <div class="dish-description">
+        <h5>Seafood Paella</h5>
+        <p>A vibrant medley of shrimp, mussels, and squid cooked with saffron-infused rice, finished with fresh herbs to create a classic Spanish experience.</p>
+      </div>
+    </div>
+    <!-- Dish 7 -->
+    <div class="dish-item">
+      <img src="images/bbq ribs.jpg" alt="BBQ Ribs">
+      <div class="dish-description">
+        <h5>BBQ Ribs</h5>
+        <p>Tender, slow-cooked pork ribs glazed in smoky barbecue sauce, served with crisp coleslaw and golden fries for the ultimate comfort meal.</p>
+      </div>
+    </div>
+    <!-- Dish 8 -->
+    <div class="dish-item reverse">
+      <img src="images/stuffed chicken breast'.jpg" alt="Stuffed Chicken Breast">
+      <div class="dish-description">
+        <h5>Stuffed Chicken Breast</h5>
+        <p>Juicy chicken breast stuffed with fresh spinach and cheese, roasted to perfection and paired with seasonal vegetables for a flavorful, elegant dish.</p>
+      </div>
+    </div>
+    <!-- Dish 9 -->
+    <div class="dish-item">
+      <img src="images/beef stroganoff.jpg" alt="Beef Stroganoff">
+      <div class="dish-description">
+        <h5>Beef Stroganoff</h5>
+        <p>Juicy chicken breast stuffed with fresh spinach and cheese, roasted to perfection and paired with seasonal vegetables for a flavorful, elegant dish.</p>
+      </div>
+    </div>
+
+    <!-- Dish 10 -->
+    <div class="dish-item reverse">
+      <img src="images/grilled veggie.jpg" alt="Grilled Veggie Platter">
+      <div class="dish-description">
+        <h5>Grilled Veggie Platter</h5>
+        <p>A colorful mix of seasonal vegetables grilled to perfection and lightly drizzled with balsamic glaze, offering a fresh and wholesome option.</p>
+      </div>
+    </div>
+    <!-- Dish 11 -->
+    <div class="dish-item">
+      <img src="images/pork tenderloin.jpg" alt="Pork Tenderloin">
+      <div class="dish-description">
+        <h5>Pork Tenderloin</h5>
+        <p>Roasted pork tenderloin coated with a honey mustard glaze, served with sautéed vegetables and a touch of fresh herbs for a balanced, savory taste.</p>
+      </div>
+    </div>
+    <!-- Dish 12 -->
+    <div class="dish-item reverse">
+      <img src="images/shrimp scampi.jpg" alt="Shrimp Scampi">
+      <div class="dish-description">
+        <h5>Shrimp Scampi</h5>
+        <p>Juicy shrimp sautéed in garlic butter served over linguine pasta.</p>
+      </div>
+    </div>
+    <!-- Dish 13 -->
+    <div class="dish-item">
+      <img src="images/eggplant parmesan.jpg" alt="Eggplant Parmesan">
+      <div class="dish-description">
+        <h5>Eggplant Parmesan</h5>
+        <p>Baked eggplant with tomato sauce, mozzarella, and parmesan cheese.</p>
+      </div>
+    </div>
+    <!-- Dish 14 -->
+    <div class="dish-item reverse">
+      <img src="images/fettucine carbonara.jpg" alt="Fettuccine Carbonara">
+      <div class="dish-description">
+        <h5>Fettuccine Carbonara</h5>
+        <p>Creamy fettuccine pasta with crispy pancetta, parmesan, and freshly cracked black pepper, offering a savory and satisfying Italian classic.</p>
+      </div>
+    </div>
+    <!-- Dish 15 -->
+    <div class="dish-item">
+      <img src="images/lenguine pesto.jpg" alt="Linguine Pesto">
+      <div class="dish-description">
+        <h5>Linguine Pesto</h5>
+        <p>Linguine tossed in a vibrant basil pesto with pine nuts and parmesan, bringing a fresh, herbaceous flavor to every bite.</p>
+      </div>
+    </div>
+    <!-- Dish 16 -->
+    <div class="dish-item reverse">
+      <img src="images/chicken parmesan.jpg" alt="Chicken Parmesan">
+      <div class="dish-description">
+        <h5>Chicken Parmesan</h5>
+        <p>Breaded chicken breast topped with marinara sauce and melted mozzarella, served alongside pasta for a rich and comforting main course.</p>
+      </div>
+    </div>
+    <!-- Dish 17 -->
+    <div class="dish-item">
+      <img src="images/seafood lenguine.jpg" alt="Seafood Linguine">
+      <div class="dish-description">
+        <h5>Seafood Linguine</h5>
+        <p>A medley of shrimp, mussels, and calamari served over linguine in a light tomato sauce, finished with fresh herbs for a delicate seafood pasta.</p>
+      </div>
+    </div>
+    <!-- Dish 18 -->
+    <div class="dish-item reverse">
+      <img src="images/beef lasgna.jpg" alt="Beef Lasagna">
+      <div class="dish-description">
+        <h5>Beef Lasagna</h5>
+        <p>Classic layered lasagna with seasoned beef, tomato sauce, and a blend of melted cheeses, baked to golden perfection for a hearty main dish.</p>
+      </div>
+    </div>
+  </section>
+</body>
+
+<!-- Footer -->
+<footer class="main-footer py-4 text-center">
+  <p><strong>Explore More:</strong></p>
+  <a href="menu.html" class="footer-link">Menu</a> |
+  <a href="starters.html" class="footer-link">Starters</a> |
+  <a href="desserts.html" class="footer-link">Desserts</a>
+  <p class="footer-quote">"A great main course is the heart of any meal."</p>
+  <p>AYCE Café &copy; 2026</p>
+</footer>
+
+</html>

@@ -1,0 +1,472 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYCE Café Menu</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <style>
+    body {
+      background-color: #0f0f0f;
+      color: #eae6df;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Section Titles */
+    .section-title {
+      color: #c9a24d;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    /* Gold divider under titles */
+    .section-title-divider {
+      width: 80px;
+      height: 3px;
+      background-color: #c9a24d;
+      margin: 0 auto 30px auto;
+      border-radius: 2px;
+    }
+
+    /* Menu filter buttons */
+    .menu-filters .btn {
+      margin: 0 5px 10px 5px;
+      background-color: transparent;
+      color: #c9a24d;
+      border: 1px solid #c9a24d;
+      transition: all 0.3s ease;
+    }
+
+    .menu-filters .btn:hover,
+    .menu-filters .btn.active {
+      background-color: #c9a24d;
+      color: #0f0f0f;
+    }
+
+    /* Cards */
+    .card {
+      background-color: #1c1a19;
+      border-radius: 20px;
+      border: 1px solid rgba(201,162,77,0.25);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+      transition: all 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(201,162,77,0.35);
+    }
+
+    .card-img-top {
+      height: 180px;
+      object-fit: cover;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .card-body {
+      text-align: center;
+      color: #eae6df;
+    }
+
+    /* Hidden class for filtering */
+    .menu-item {
+      display: none;
+    }
+    .menu-item.show {
+      display: block;
+    }
+    .nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c9a24d;
+}
+
+.nav-links a.active {
+  color: #c9a24d;
+  border-bottom: 2px solid #c9a24d;
+  padding-bottom: 5px;
+}
+
+    </style>
+    </head>
+    <body>
+  <section style="margin-top: 60px;">
+    <div class="nav-links text-center">
+  <a href="ayce.html" class="active">HOME</a>
+  <a href="menu.html" class="active">MENU</a>
+  <a href="maindishes.html" class="active">MAIN DISHES</a>
+  <a href="desserts.html" class="active">DESSERTS</a>
+  <a href="starters.html" class="active">STARTERS</a>
+  </div>
+  </section>
+    <!-- Menu Filters -->
+    <div class="nav-links container text-center my-5">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="section-title-divider"></div>
+      <div class="menu-filters">
+        <a href="italian.html">Italian</a> 
+        <a href="african.html">African</a>
+        <a href="mexican.html">Mexican</a>
+        <a href="asian.html">Asian</a>
+      </div>
+    </div>
+
+    <!-- Menu Items -->
+    <div class="container">
+      <div class="row g-4 menu-items">
+        
+        <!-- ITALIAN -->
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/pizza magherita.jpg" class="card-img-top" alt="Pizza Margherita">
+            <div class="card-body">
+              <h6>Pizza Margherita</h6>
+              <p>$12.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/creamy pasta 2.jpg" class="card-img-top" alt="Creamy Pasta">
+            <div class="card-body">
+              <h6>Creamy Pasta</h6>
+              <p>$13.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/lasgna.jpg" class="card-img-top" alt="Lasagna">
+            <div class="card-body">
+              <h6>Lasagna</h6>
+              <p>$14.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/risoto.jpg" class="card-img-top" alt="Risotto">
+            <div class="card-body">
+              <h6>Risotto</h6>
+              <p>$13.75</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/bruscheta.jpg" class="card-img-top" alt="Bruschetta">
+            <div class="card-body">
+              <h6>Bruschetta</h6>
+              <p>$9.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/carbonara.jpg" class="card-img-top" alt="Carbonara">
+            <div class="card-body">
+              <h6>Carbonara</h6>
+              <p>$13.25</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/tiramisu.jpg" class="card-img-top" alt="Tiramisu">
+            <div class="card-body">
+              <h6>Tiramisu</h6>
+              <p>$7.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item italian show">
+          <div class="card">
+            <img src="images/caprese salad.jpg" class="card-img-top" alt="Caprese Salad">
+            <div class="card-body">
+              <h6>Caprese Salad</h6>
+              <p>$10.50</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AFRICAN -->
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/ugali and sukuma.jpg" class="card-img-top" alt="Ugali & Sukuma">
+            <div class="card-body">
+              <h6>Ugali & Sukuma</h6>
+              <p>$11.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/nyama choma.jpg" class="card-img-top" alt="Nyama Choma">
+            <div class="card-body">
+              <h6>Nyama Choma</h6>
+              <p>$15.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/jollof rice.jpg" class="card-img-top" alt="Jollof Rice">
+            <div class="card-body">
+              <h6>Jollof Rice</h6>
+              <p>$12.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/beef stew.jpg" class="card-img-top" alt="Beef Stew">
+            <div class="card-body">
+              <h6>Beef Stew</h6>
+              <p>$13.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/samosa.jpg" class="card-img-top" alt="Samosas">
+            <div class="card-body">
+              <h6>Samosas</h6>
+              <p>$5.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/pilau.jpg" class="card-img-top" alt="Pilau">
+            <div class="card-body">
+              <h6>Pilau</h6>
+              <p>$11.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/chapati and beef.jpg" class="card-img-top" alt="Chapati">
+            <div class="card-body">
+              <h6>Chapati</h6>
+              <p>$4.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item african show">
+          <div class="card">
+            <img src="images/fried plantains.jpg" class="card-img-top" alt="Fried Plantains">
+            <div class="card-body">
+              <h6>Fried Plantains</h6>
+              <p>$6.99</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MEXICAN -->
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/tacos.jpg" class="card-img-top" alt="Tacos">
+            <div class="card-body">
+              <h6>Tacos</h6>
+              <p>$10.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/enchiladas.jpg" class="card-img-top" alt="Enchiladas">
+            <div class="card-body">
+              <h6>Enchiladas</h6>
+              <p>$11.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/burrito.jpg" class="card-img-top" alt="Burrito">
+            <div class="card-body">
+              <h6>Burrito</h6>
+              <p>$12.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/guacamole.jpg" class="card-img-top" alt="Guacamole">
+            <div class="card-body">
+              <h6>Guacamole</h6>
+              <p>$6.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/quesidilla.jpg" class="card-img-top" alt="Quesadilla">
+            <div class="card-body">
+              <h6>Quesadilla</h6>
+              <p>$9.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/nachos.jpg" class="card-img-top" alt="Nachos">
+            <div class="card-body">
+              <h6>Nachos</h6>
+              <p>$8.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/churros.jpg" class="card-img-top" alt="Churros">
+            <div class="card-body">
+              <h6>Churros</h6>
+              <p>$5.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item mexican show">
+          <div class="card">
+            <img src="images/mexican salad.jpg" class="card-img-top" alt="Mexican Salad">
+            <div class="card-body">
+              <h6>Mexican Salad</h6>
+              <p>$9.50</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ASIAN -->
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/fried rice.jpg" class="card-img-top" alt="Fried Rice">
+            <div class="card-body">
+              <h6>Fried Rice</h6>
+              <p>$10.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/noodles.jpg" class="card-img-top" alt="Noodles">
+            <div class="card-body">
+              <h6>Noodles</h6>
+              <p>$11.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/sweet and sour chicken.jpg" class="card-img-top" alt="Sweet & Sour Chicken">
+            <div class="card-body">
+              <h6>Sweet & Sour Chicken</h6>
+              <p>$12.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/dumplings.jpg" class="card-img-top" alt="Dim Sum">
+            <div class="card-body">
+              <h6>Dumplings</h6>
+              <p>$9.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/ramen.jpg" class="card-img-top" alt="Ramen">
+            <div class="card-body">
+              <h6>Ramen</h6>
+              <p>$11.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/sushi.jpg" class="card-img-top" alt="Sushi">
+            <div class="card-body">
+              <h6>Sushi</h6>
+              <p>$14.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/spring rolls.jpg" class="card-img-top" alt="Spring Rolls">
+            <div class="card-body">
+              <h6>Spring Rolls</h6>
+              <p>$6.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 menu-item asian show">
+          <div class="card">
+            <img src="images/teriyaki chicken.jpg" class="card-img-top" alt="Teriyaki Chicken">
+            <div class="card-body">
+              <h6>Teriyaki Chicken</h6>
+              <p>$13.50</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <br><hr>
+    <footer class="footer mt-5">
+    <div class="container py-5">
+      <div class="row text-center text-md-start">
+      
+        <!-- Brand -->
+        <div class="col-md-4 mb-4">
+          <h4 class="footer-title">AYCE CAFE</h4>
+          <p class="footer-text">
+            All You Can Eat café serving global flavors in a warm, modern. <br>
+            Love at first bite.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="ayce.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="maindishes.html">About Us</a></li>
+            <li><a href="starters.html">Starters</a></li>
+            <li><a href="desserts.html">Desserts</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact -->
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-title">Contact</h5>
+          <p> Nairobi, Kenya</p>
+          <p> +254 700 000 000</p>
+          <p> info@aycecafe.com</p>
+          <p> Daily: 9AM-11PM</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom text-center py-3">
+      © 2026 AYCE Cafe. All Rights Reserved.
+    </div>
+  </footer>
+
+    </body>
+    </html>
+  
